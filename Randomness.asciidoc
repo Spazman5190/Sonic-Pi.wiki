@@ -1,0 +1,6 @@
+loop do
+  use_synth :supersaw
+  use_random_seed dice(20)
+  play rrand(51, 90), sustain:rand, sustain_level:rand, attack:rand, attack_level:rand, decay:rand, decay_level:rand, release:rand, pan:rand
+  sleep dice(6)
+end
